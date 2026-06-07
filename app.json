@@ -4,7 +4,7 @@
     "slug": "ReactNative",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/ecuador-logo.png",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "backgroundColor": "#0B2B6B",
     "splash": {
@@ -12,6 +12,17 @@
       "resizeMode": "contain",
       "backgroundColor": "#0B2B6B"
     },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B2B6B",
+          "image": "./assets/ecuador-logo.png",
+          "imageWidth": 180,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
     "ios": {
       "supportsTablet": true
     }
