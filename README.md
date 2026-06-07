@@ -1,14 +1,30 @@
 # React Native Expo - Selección Ecuatoriana
 
-Aplicación móvil básica hecha con Expo Go.
+Aplicación móvil básica hecha con React Native y Expo Go.
 
-## Contiene
-- Splash inicial de 3 segundos
-- Pantalla Home con título, logo y descripción
+## Lo que hace
+- Muestra una pantalla de bienvenida con el logo de la Selección Ecuatoriana.
+- Espera 3 segundos.
+- Muestra una pantalla principal con un título, imagen y una breve descripción.
 
-## Ejecutar
+## Cómo ejecutarla
+1. Instala las dependencias:
+```bash
+npm install
+```
+
+2. Inicia el proyecto:
 ```bash
 npm start
 ```
 
-Luego escanea el QR con Expo Go.
+3. Abre Expo Go en el celular y escanea el QR.
+
+## Si no carga bien
+Usa este comando para limpiar la caché:
+```bash
+npx expo start -c
+```
+
+## Nota
+Si es la primera vez que abres el proyecto, primero debes hacer `npm install`.
