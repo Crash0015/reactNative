@@ -1,10 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Image, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
-import * as SplashScreen from 'expo-splash-screen';
 
 const LOGO = require('./assets/ecuador-logo.png');
-
-SplashScreen.preventAutoHideAsync();
 
 export default function App() {
   const [loading, setLoading] = useState(true);
@@ -13,12 +10,6 @@ export default function App() {
     const timer = setTimeout(() => setLoading(false), 3000);
     return () => clearTimeout(timer);
   }, []);
-
-  useEffect(() => {
-    if (!loading) {
-      SplashScreen.hide();
-    }
-  }, [loading]);
 
   if (loading) {
     return (
